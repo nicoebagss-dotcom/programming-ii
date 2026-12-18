@@ -1,0 +1,111 @@
+body {
+  background: #f4f5fb;
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+
+/* NAVIGATION BAR */
+.navbar {
+  background: #5426a5;
+}
+
+.navbar-brand,
+.nav-link {
+  color: white !important;
+}
+
+.navbar-brand {
+  font-weight: bold;
+}
+
+.nav-link:hover {
+  color: #e0d0ff !important;
+}
+
+/* STUDENT PROFILE */
+.welcome {
+  background: linear-gradient(120deg, #5426a5, #9671d5);
+  color: white;
+  border-radius: 15px;
+  padding: 30px;
+}
+
+.profile-img {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border: 5px solid white;
+}
+
+/* SECTION TITLES */
+.section-title {
+  color: #5426a5;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+/* SUMMARY CARDS */
+.summary-card {
+  border: none;
+  border-radius: 15px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+}
+
+.summary-card:hover {
+  transform: translateY(-5px);
+}
+
+/* CUSTOM CARDS */
+.custom-card {
+  border: none;
+  border-radius: 15px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+}
+
+.custom-card:hover {
+  transform: translateY(-3px);
+}
+
+/* SUBJECT ICON */
+.subject-icon {
+  font-size: 28px;
+}
+
+/* BUTTONS */
+.btn-primary {
+  background-color: #5426a5;
+  border-color: #5426a5;
+}
+
+.btn-primary:hover {
+  background-color: #3d197d;
+  border-color: #3d197d;
+}
+
+/* FOOTER */
+footer {
+  background: #5426a5;
+  color: white;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 576px) {
+  .welcome {
+    padding: 20px;
+  }
+
+  .navbar-brand {
+    font-size: 16px;
+  }
+
+  .nav-link {
+    font-size: 12px;
+    margin-left: 5px;
+  }
+
+  .section-title {
+    font-size: 21px;
+  }
+}
